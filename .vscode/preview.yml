@@ -1,0 +1,9 @@
+autoOpen: true
+apps:
+  - port: 8080
+    run: python3 -m http.server 8080
+    root: ./
+    name: 羽动天下-羽毛球资讯网站
+    description: 羽毛球综合资讯平台，包含赛事、装备、教学和球员信息
+    autoOpen: true
+    autoPreview: true
